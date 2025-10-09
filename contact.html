@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Social Media Links</title>
+  <link rel="shortcut icon" href="favicon.ico" type="favicon">
+
+  <!-- Font Awesome -->
+  <link
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    rel="stylesheet"
+  />
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #db8a2d;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      gap: 40px;
+    }
+
+    section.social-section {
+      text-align: center;
+    }
+
+    section h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #fff;
+      text-shadow: 1px 1px 2px #5a3c01;
+    }
+
+    nav ul.social-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 auto;
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    .social-list li a {
+      font-size: 2rem;
+      color: #333;
+      background-color: #e0e0e0;
+      padding: 15px;
+      border-radius: 50%;
+      display: inline-block;
+      transition: all 0.3s ease;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      text-decoration: none;
+    }
+
+    /* Hover Effects */
+    .social-list li a:hover {
+      background-color: #444;
+      color: #fff;
+      margin-top: -5px;
+      box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+      transform: scale(1.1);
+    }
+
+    /* Individual hover color overrides */
+    .social-list a.instagram:hover {
+      background-color: #e4405f;
+    }
+
+    .social-list a.twitter:hover {
+      background-color: #1da1f2;
+    }
+
+    .social-list a.facebook:hover {
+      background-color: #1877f2;
+    }
+
+    .social-list a.linkedin:hover {
+      background-color: #0077b5;
+    }
+
+    /* Bottom nav styling */
+    nav.bottom-nav {
+      display: flex;
+      gap: 30px;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    nav.bottom-nav a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 1.2rem;
+      padding: 5px 10px;
+      border-radius: 5px;
+      transition: background-color 0.3s ease;
+    }
+
+    nav.bottom-nav a:hover {
+      background-color: rgba(255, 255, 255, 0.3);
+    }
+
+    
+    @media (max-width: 600px) {
+      nav ul.social-list {
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      nav.bottom-nav {
+        flex-direction: column;
+        gap: 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="social-section">
+    <h2>CONTACT ME FOR MORE DETAILS</h2>
+    <nav aria-label="Social Media Links">
+      <ul class="social-list">
+        <li>
+          <a href="https://www.instagram.com/qclerrr/?igsh=dm9rY2R3cDJwZjRr#" class="instagram" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-instagram"></i>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.facebook.com/lingfei26#" class="facebook" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+        </li>
+        
+      </ul>
+    </nav>
+  </section>
+
+  <nav class="bottom-nav" aria-label="Primary navigation">
+    <a href="index.html">HOME</a>
+    <a href="about.html">ABOUT</a>
+  </nav>
+
+</body>
+</html>
